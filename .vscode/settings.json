@@ -1,5 +1,6 @@
 {
     "conventionalCommits.scopes": [
-        "add ghook"
+        "add ghook",
+        "readme"
     ]
 }
